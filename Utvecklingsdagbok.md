@@ -21,3 +21,10 @@ På börjat appen, skapat startsidan och gjort register funktionen.
 Jobba med moduler
 ### Vad ska jag göra nästa gång?
 Göra klart startsidan med login och register funktionerna.
+## 2018-04-12
+### Vad har jag gjort?
+Gjort klart post ('/login').
+### Vad var svårt/ vad hade jag problem med?
+Hade ett problem med olika variabelnamn i formuläret och appen. Orsakade ett problem som tog extremt lång tid att felsöka.
+### Vad ska jag göra nästa gång?
+Bygga på de olika chatt funktionerna
