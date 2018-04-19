@@ -28,3 +28,10 @@ Gjort klart post ('/login').
 Hade ett problem med olika variabelnamn i formuläret och appen. Orsakade ett problem som tog extremt lång tid att felsöka.
 ### Vad ska jag göra nästa gång?
 Bygga på de olika chatt funktionerna
+## 2018-04-19
+### Vad har jag gjort?
+Jobbat med en sök funktion och bugg fixat denna. Jag har även påbörjat profilbilds funktionen.
+### Vad var svårt/ vad hade jag problem med?
+Hade problem med cache minnet som inte reloada ordentligt, därav så uppdaterades min css inte som den skulle. Dessutom så hade jag problem med att skapa tabellerna för sökfunktionen.
+### Vad ska jag göra nästa gång?
+Fortsätta med tabellerna och skapa add_friend och create_group funktionerna.
