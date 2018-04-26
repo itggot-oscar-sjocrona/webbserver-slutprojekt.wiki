@@ -35,3 +35,10 @@ Jobbat med en sök funktion och bugg fixat denna.
 Hade problem med cache minnet som inte reloada ordentligt, därav så uppdaterades min css inte som den skulle. Dessutom så hade jag problem med att skapa tabellerna för sökfunktionen.
 ### Vad ska jag göra nästa gång?
 Fortsätta med tabellerna och skapa add_friend och create_group funktionerna.
+## 2018-04-26
+### Vad har jag gjort?
+Gjorde klart sök funktionen och lagt direkt meddelanden till de du söker upp. Jag bestämde mig även för att skippa profil bild och att ersätta add_friend med en direkt meddelande funktion. 
+### Vad var svårt/ vad hade jag problem med?
+Jag hade problem med att få direkt_meddelanden att fungera som jag ville, vilket jag löste genom att ändra i databasen.
+### Vad ska jag göra nästa gång?
+Behöver göra ett nytt er-diagram som fungerar för den nya databasen och skall även fortsätta med att avsluta alla chatt/ grupp funktioner, därefter skall jag fixa css:en om jag hinner.
