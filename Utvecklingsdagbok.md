@@ -30,7 +30,7 @@ Hade ett problem med olika variabelnamn i formuläret och appen. Orsakade ett pr
 Bygga på de olika chatt funktionerna
 ## 2018-04-19
 ### Vad har jag gjort?
-Jobbat med en sök funktion och bugg fixat denna. Jag har även påbörjat profilbilds funktionen.
+Jobbat med en sök funktion och bugg fixat denna.
 ### Vad var svårt/ vad hade jag problem med?
 Hade problem med cache minnet som inte reloada ordentligt, därav så uppdaterades min css inte som den skulle. Dessutom så hade jag problem med att skapa tabellerna för sökfunktionen.
 ### Vad ska jag göra nästa gång?
