@@ -42,3 +42,10 @@ Gjorde klart sök funktionen och lagt direkt meddelanden till de du söker upp. 
 Jag hade problem med att få direkt_meddelanden att fungera som jag ville, vilket jag löste genom att ändra i databasen.
 ### Vad ska jag göra nästa gång?
 Behöver göra ett nytt er-diagram som fungerar för den nya databasen och skall även fortsätta med att avsluta alla chatt/ grupp funktioner, därefter skall jag fixa css:en om jag hinner.
+##2018-05-03
+### Vad har jag gjort?
+Jag ändrade lite i funktionaliteten för att göra projektet mer hanterbart. Jag skapade även gör grupp funktionen, skicka meddelande till gruppen och alla andra små delar som till hör chatt funktionen. Jag ändrade även lite i databasen och gjorde ett nytt er-diagram för att matcha den nya funktionaliteten. Jag avslutade med att göra en modul som censurerar meddelanden.
+### Vad var svårt/ vad hade jag problem med?
+Jag hade en hel del problem med att få min original idé och funka därav så fick jag ändra min plan lite. Jag hann inte heller göra särskilt mycket CSS bara det minimala för att göra sidan funktionable. Det svåraste var dock att ändra sök funktionen så att den agera med java script. Censur funktion var även lite lurig att bygga då jag var ovan vid sträng hanteringen i ruby, men efter lite research gick det att fixa lätt.
+### Vad ska jag göra nästa gång?
+Inget är klar.
